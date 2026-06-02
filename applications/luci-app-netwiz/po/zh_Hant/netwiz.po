@@ -1,0 +1,1322 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Network Wizard"
+msgstr "網路設定"
+
+msgid "Netwiz NETWORK SETUP"
+msgstr "Netwiz 網路設定精靈"
+
+msgid "Pure · Secure · Non-destructive Minimalist Config"
+msgstr "純粹 · 安全 · 無損的極簡設定"
+
+msgid "Secondary Router Mode"
+msgstr "二級路由模式"
+
+msgid "Upstream network dials up, this device acts as a secondary router."
+msgstr "上級網路負責撥號，本設備作為二級路由使用。"
+
+msgid "PPPoE Dial-up"
+msgstr "PPPoE 撥號"
+
+msgid "Dial up directly using account and password on this device."
+msgstr "在本設備上直接使用寬頻帳號和密碼進行撥號。"
+
+msgid "LAN Settings"
+msgstr "區域網路設定"
+
+msgid "Change device LAN IP, or switch to AP Wired Relay mode."
+msgstr "修改設備區域網 IP，或切換至旁路由（AP有線中繼）模式，一鍵下發IPv6。"
+
+msgid "Reading underlying config..."
+msgstr "正在讀取底層設定..."
+
+msgid "Back to Home"
+msgstr "返回首頁"
+
+msgid "Configure WAN"
+msgstr "設定外網 (WAN)"
+
+msgid "Connection Type"
+msgstr "連線方式"
+
+msgid "DHCP (Auto)"
+msgstr "自動取得 IP (DHCP)"
+
+msgid "Static IP"
+msgstr "靜態 IP"
+
+msgid "Gateway"
+msgstr "閘道器"
+
+msgid "e.g., 192.168.1.2"
+msgstr "例如：192.168.1.2"
+
+msgid "e.g., 192.168.1.1"
+msgstr "例如：192.168.1.1"
+
+msgid "PPPoE Credentials"
+msgstr "PPPoE 撥號資訊"
+
+msgid "PPPoE Username"
+msgstr "寬頻帳號"
+
+msgid "Enter PPPoE username"
+msgstr "請輸入寬頻帳號"
+
+msgid "PPPoE Password"
+msgstr "寬頻密碼"
+
+msgid "Enter PPPoE password"
+msgstr "請輸入寬頻密碼"
+
+msgid "Configure LAN"
+msgstr "設定區域網路 (LAN)"
+
+msgid "Safe Mode (Recommended ON)"
+msgstr "安全模式 (建議開啟，防失聯)"
+
+msgid "Enable AP Wired Relay"
+msgstr "啟用旁路由（AP有線中繼）模式"
+
+msgid "<b style=\"font-size: 16px;\">AP Wired Relay Enabled:</b><br>1. DHCP will be disabled. <b style=\"color: #059669;\">Devices must use static IPs or get IPs from upstream.</b><br>2. If LAN IP changes, ensure your client is in the same subnet to avoid <b style=\"color: #059669;\">losing access</b>."
+msgstr "<b style=\"font-size: 16px;\">AP 有線中繼模式已開啟：</b><br>1. DHCP 將被禁用。<b style=\"color: #059669;\">設備必須使用靜態 IP 或由上級路由分配 IP。</b><br>2. 若修改了區域網 IP，請確保設備與新 IP 處於同一網段，以免<b style=\"color: #059669;\">防失聯回滾觸發</b>。"
+
+msgid "<b style=\"font-size: 16px;\">Main Router Mode Enabled:</b><br>1. DHCP will be enabled. This device assigns IPs.<br>2. If LAN IP changes, ensure your client is in the same subnet to avoid <b style=\"color: #ef4444;\">losing access</b>."
+msgstr "<b style=\"font-size: 16px;\">主路由模式已開啟：</b><br>1. DHCP 服務將開啟，由本設備負責分配區域網 IP。<br>2. 若修改了區域網 IP，請確保設備與新 IP 處於同一網段，以免<b style=\"color: #ef4444;\">防失聯回滾觸發</b>。"
+
+msgid "Device LAN IP"
+msgstr "設備區域網路 IP"
+
+msgid "LAN Gateway"
+msgstr "區域網路閘道器"
+
+msgid "Blank for Main, required for AP Wired Relay"
+msgstr "主路由留空，旁路由（AP有線中繼）必填"
+
+msgid "Back"
+msgstr "上一步"
+
+msgid "Next Step"
+msgstr "下一步"
+
+msgid "Back to Edit"
+msgstr "返回修改"
+
+msgid "Confirm Configuration"
+msgstr "確認設定資訊"
+
+msgid "The following settings will be applied, please verify:"
+msgstr "即將套用以下網路設定，請仔細核對："
+
+msgid "Application Notes:"
+msgstr "套用須知："
+
+msgid "After confirmation, the network will restart and apply new settings."
+msgstr "確認後，系統將重啟網路服務以套用新設定。"
+
+msgid "The system will auto-refresh or redirect in 15 seconds."
+msgstr "大約 15 秒後，頁面將自動重新整理或跳轉。"
+
+msgid "Apply Settings"
+msgstr "確認並套用"
+
+msgid "AP Wired Relay"
+msgstr "旁路由（AP有線中繼）模式"
+
+msgid "Main Router (PPPoE)"
+msgstr "主路由 (PPPoE 撥號)"
+
+msgid "Secondary Router (DHCP)"
+msgstr "二級路由 (自動取得)"
+
+msgid "Secondary Router (Static IP)"
+msgstr "二級路由 (靜態 IP)"
+
+msgid "LAN Mode"
+msgstr "區域網路模式"
+
+msgid "Device IP:"
+msgstr "設備 IP："
+
+msgid "Upstream GW:"
+msgstr "上級閘道器："
+
+msgid "Public IP:"
+msgstr "公網 IP："
+
+msgid "Remote GW:"
+msgstr "遠端閘道器："
+
+msgid "LAN IP:"
+msgstr "區域網路 IP："
+
+msgid "Status:"
+msgstr "狀態："
+
+msgid "Waiting for remote response"
+msgstr "等待遠端回應..."
+
+msgid "WAN IP:"
+msgstr "外網 IP："
+
+msgid "Getting IP..."
+msgstr "正在取得 IP..."
+
+msgid "DHCP Service:"
+msgstr "DHCP 服務："
+
+msgid "Enabled"
+msgstr "已開啟"
+
+msgid "Disabled"
+msgstr "已停用"
+
+msgid "Dial Success"
+msgstr "撥號成功"
+
+msgid "Dialing / Disconnected"
+msgstr "撥號中 / 未連線"
+
+msgid "IP Acquired"
+msgstr "已取得 IP"
+
+msgid "Waiting for IP..."
+msgstr "等待分配 IP..."
+
+msgid "Interface Connected"
+msgstr "介面已連線"
+
+msgid "Cable Unplugged"
+msgstr "網路線未插入"
+
+msgid "Getting..."
+msgstr "取得中..."
+
+msgid "Not acquired"
+msgstr "未取得"
+
+msgid "Not set"
+msgstr "未設定"
+
+msgid "Incomplete info"
+msgstr "資訊不完整"
+
+msgid "Device IP cannot be empty."
+msgstr "設備 IP 不能為空。"
+
+msgid "Static IP and Gateway cannot be empty."
+msgstr "靜態 IP 和閘道器不能為空。"
+
+msgid "PPPoE username and password cannot be empty."
+msgstr "寬頻帳號和密碼不能為空。"
+
+msgid "Format Error"
+msgstr "格式錯誤"
+
+msgid "The device IP is invalid, please check!"
+msgstr "設備 IP 格式不正確，請檢查！"
+
+msgid "WAN IP is invalid, please check!"
+msgstr "外網 IP 格式不正確，請檢查！"
+
+msgid "Gateway IP is invalid, please check!"
+msgstr "閘道器 IP 格式不正確，請檢查！"
+
+msgid "Logic Error"
+msgstr "邏輯錯誤"
+
+msgid "AP Wired Relay requires an upstream gateway IP."
+msgstr "旁路由（AP有線中繼）模式下，閘道器為必填項。"
+
+msgid "WAN Static IP MUST NOT be the same as the gateway!"
+msgstr "WAN 靜態 IP 絕對不能和閘道器一模一樣！"
+
+msgid "In AP/Relay mode, the device IP MUST NOT be the exact same as the Gateway! (Tip: The Gateway should be the LAN IP of your upstream main router, and this device needs its own unique IP)"
+msgstr "【旁路由 / 有線中繼 (AP)】模式下，本設備 IP 絕對不能與網關完全一樣但網段需要相同！（💡 提示：網關請填寫上級主路由的 LAN 口 IP 地址）"
+
+msgid "No Changes Needed"
+msgstr "未發生更改"
+
+msgid "Your settings match the current router config exactly."
+msgstr "您的設定與底層設定完全一致，無需重複下發。"
+
+msgid "Exit to Home"
+msgstr "返回首頁"
+
+msgid "Conflict Blocked"
+msgstr "設定衝突攔截"
+
+msgid "The WAN IP cannot be the same as the current LAN IP ({ip})!"
+msgstr "WAN 埠 IP 不能與目前區域網路 IP ({ip}) 相同！"
+
+msgid "The WAN port cannot be in the same subnet as the LAN ({ip})!"
+msgstr "WAN 埠不能與區域網路 ({ip}) 處於同一網段！"
+
+msgid "This causes a routing loop."
+msgstr "這會導致嚴重的路由迴圈。"
+
+msgid "Suggestion: Your upstream network uses the same IP subnet. Please go to [LAN Settings] first and change your Device LAN IP (e.g. to 192.168.10.1) to prevent network crash."
+msgstr "建議：您的上級網路使用了相同的 IP 網段。請先前往【區域網路設定】，修改本設備的區域網路 IP（例如改為 192.168.10.1）以防止網路癱瘓。"
+
+msgid "Subnet Error"
+msgstr "網段錯誤"
+
+msgid "The WAN Static IP must be in the same subnet as the Gateway!"
+msgstr "WAN 靜態 IP 必須與閘道器處於同一網段！"
+
+msgid "e.g., if gateway is {gw}, the IP must be {ip}.x"
+msgstr "例如：如果閘道器是 {gw}，則 IP 必須是 {ip}.x"
+
+msgid "In AP/Relay mode, the device IP must be in the same subnet as the Gateway! (Tip: The Gateway should be the LAN IP of your upstream main router)"
+msgstr "【旁路由 / 有線中繼 (AP)】模式下，本設備 IP 必須與網關處於同一網段！（💡 提示：網關請填寫上級主路由的 LAN 口 IP 地址）"
+
+msgid "Config Warning"
+msgstr "高危操作警告"
+
+msgid "You selected [Main Router Mode] but filled in the [Gateway].<br><br><b>For a standard main router, the gateway must be blank.</b> Entering a gateway may cause the device to fail at distributing network, leading to a total outage!<br><br>Are you sure you want to do this?"
+msgstr "您選擇了【主路由模式】，但填寫了【閘道器】。<br><br><b>作為主路由，閘道器必須留空。</b>強行指定閘道器極易導致底層路由表錯亂，全屋斷網！<br><br>您確定要繼續強行保存嗎？"
+
+msgid "Force Apply"
+msgstr "確認強行保存"
+
+msgid "System Exception"
+msgstr "系統異常"
+
+msgid "Cannot read underlying config for validation, please refresh."
+msgstr "無法讀取底層設定進行防呆校驗，請重新整理頁面重試。"
+
+msgid "Applying Configuration"
+msgstr "正在套用設定"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Account"
+msgstr "帳號"
+
+msgid "Password"
+msgstr "密碼"
+
+msgid "IP & Gateway"
+msgstr "IP 與閘道器"
+
+msgid "Auto-assigned by upstream router"
+msgstr "由上級路由自動分配"
+
+msgid "Target:"
+msgstr "目標："
+
+msgid "Modifying LAN IP"
+msgstr "正在修改區域網路 IP"
+
+msgid "Switching to AP Wired Relay"
+msgstr "正在切換至旁路由（AP有線中繼）模式"
+
+msgid "Switching WAN to DHCP"
+msgstr "正在切換 WAN 埠為 DHCP (自動取得)"
+
+msgid "Switching WAN to Static IP"
+msgstr "正在切換 WAN 埠為靜態 IP"
+
+msgid "Applying PPPoE Dial-up"
+msgstr "正在套用 PPPoE 撥號"
+
+msgid "Writing configuration to system, please do not close the page..."
+msgstr "正在將設定寫入系統，請勿關閉頁面..."
+
+msgid "Connecting to new IP... Config will auto-rollback upon timeout."
+msgstr "正在嘗試連接新 IP... 失聯超時將會自動回滾配置"
+
+msgid "Waiting for network service to restart... Elapsed: {sec}s"
+msgstr "正在等待網路服務重啟... 已耗時：{sec}秒"
+
+msgid "Waiting for router to safely restore... Elapsed: {sec}s"
+msgstr "正在等待舊 IP 恢復... 已耗時：{sec}秒"
+
+msgid "Rollback countdown: <b style=\"color:#f59e0b;\">{sec}</b> / {total} s"
+msgstr "防失聯倒數計時：<b style=\"color:#f59e0b;\">{sec}</b> / {total} 秒"
+
+msgid "If enabled, the system will auto-revert if you lose connection within 120s."
+msgstr "開啟後，若修改 IP 導致失聯，系統將在 120 秒後自動回退恢復。"
+
+msgid "Safe mode disabled. Applying immediately without rollback protection..."
+msgstr "已關閉防失聯保護，配置立刻生效。"
+
+msgid "If IP changed, please update PC IP. Auto-redirecting when connected..."
+msgstr "若 IP 修改引發失聯，將設備 IP 改為同網段即可正常存取路由器，網路連通後將自動跳轉…"
+
+msgid "Waiting for router to abort changes and restore network..."
+msgstr "正在等待路由器放棄修改並恢復網絡..."
+
+msgid "Wi-Fi Settings"
+msgstr "Wi-Fi 設定"
+
+msgid "Set Wi-Fi name, password, enable Wireless Relay (WISP) and Seamless Roaming."
+msgstr "設置WiFi帳號、密碼，開啟無線中繼 (WISP)，開啟路由間無縫漫遊。"
+
+msgid "Configure Wi-Fi"
+msgstr "設定 Wi-Fi"
+
+msgid "Smart Connect (All Bands)"
+msgstr "多頻合一 (智能漫遊)"
+
+msgid "Enable Wi-Fi"
+msgstr "啟用 Wi-Fi"
+
+msgid "Enable 2.4G Wi-Fi"
+msgstr "啟用 2.4G Wi-Fi"
+
+msgid "Enable 5G Wi-Fi"
+msgstr "啟用 5G Wi-Fi"
+
+msgid "Network Name (SSID)"
+msgstr "無線網路名稱 (SSID)"
+
+msgid "Wi-Fi Password"
+msgstr "Wi-Fi 密碼"
+
+msgid "Encryption"
+msgstr "加密方式"
+
+msgid "Enable 802.11b (Legacy Mode)"
+msgstr "啟用 802.11b (舊版相容模式)"
+
+msgid "Only enable if very old IoT devices cannot connect."
+msgstr "僅在極舊的智慧家電/物聯網設備無法連線時才建議開啟。"
+
+msgid "No Password (Open)"
+msgstr "無密碼 (開放)"
+
+msgid "WPA2-PSK (Stable)"
+msgstr "WPA2-PSK (穩定相容)"
+
+msgid "WPA3-SAE (Secure)"
+msgstr "WPA3-SAE (高安全性)"
+
+msgid "WPA2/WPA3 Mixed (Recommended)"
+msgstr "WPA2/WPA3 混合 (建議)"
+
+msgid "2.4G Wi-Fi"
+msgstr "2.4G Wi-Fi"
+
+msgid "5G Wi-Fi"
+msgstr "5G Wi-Fi"
+
+msgid "SSID cannot be empty."
+msgstr "網路名稱 (SSID) 不能為空。"
+
+msgid "Wi-Fi password must be at least 8 characters."
+msgstr "Wi-Fi 密碼長度必須至少為 8 個字元。"
+
+msgid "Applying Wi-Fi Settings"
+msgstr "正在套用 Wi-Fi 設定"
+
+msgid "Advanced Settings"
+msgstr "進階設定"
+
+msgid "Hide Advanced"
+msgstr "收起進階設定"
+
+msgid "Hide Wi-Fi Name (SSID)"
+msgstr "隱藏 Wi-Fi 名稱"
+
+msgid "Channel"
+msgstr "頻道 (Channel)"
+
+msgid "Channel Width"
+msgstr "通道寬度 (頻寬)"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Wireless Mode"
+msgstr "無線模式 (Mode)"
+
+msgid "⚠️ Severe Warning"
+msgstr "⚠️ 嚴重警告"
+
+msgid "Forcibly modifying the wireless physical mode may cause the hardware driver to crash or the Wi-Fi to disappear permanently if the chip does not support it! It is highly recommended to keep it on [Auto].<br><br>Are you absolutely sure you want to change this?"
+msgstr "如果強行指定的物理模式與網卡晶片實際支援的能力不匹配，將導致<b>底層驅動直接崩潰、Wi-Fi 永久消失！</b>強烈建議保持為【自動 (推薦)】。<br><br>您確定要強行修改模式嗎？"
+
+msgid "Enable IPv6 (DHCPv6)"
+msgstr "啟用 IPv6 (DHCPv6)"
+
+msgid "Wi-Fi Status"
+msgstr "Wi-Fi 狀態"
+
+msgid "5G Wi-Fi Account"
+msgstr "5G Wi-Fi 帳號"
+
+msgid "2.4G Wi-Fi Account"
+msgstr "2.4G Wi-Fi 帳號"
+
+msgid "No Password"
+msgstr "無密碼"
+
+msgid "Enable Wireless Relay (WISP)"
+msgstr "啟用無線中繼 (WISP)"
+
+msgid "Receive upstream Wi-Fi and broadcast your own network."
+msgstr "接收上級 Wi-Fi 信號，並廣播您自己的專屬網絡。"
+
+msgid "WISP Enabled"
+msgstr "已開啟無線中繼"
+
+msgid "Scan Nearby Wi-Fi"
+msgstr "掃描附近 Wi-Fi"
+
+msgid "Select Upstream Network"
+msgstr "選擇上級網絡"
+
+msgid "Password for upstream:"
+msgstr "上級 Wi-Fi 密碼："
+
+msgid "Scanning..."
+msgstr "正在掃描..."
+
+msgid "No networks found."
+msgstr "未找到任何網絡。"
+
+msgid "Scan failed. Driver might be busy."
+msgstr "掃描失敗。無線驅動可能繁忙，請重試。"
+
+msgid "Target Wi-Fi"
+msgstr "目標 Wi-Fi 名稱"
+
+msgid "Upstream Wi-Fi Password"
+msgstr "請輸入上級 Wi-Fi 的密碼"
+
+msgid "802.11k/v/r Fast Roaming"
+msgstr "802.11k/v/r 無縫漫遊"
+
+msgid "Enable seamless roaming between routers with one click (Prerequisite: Same SSID, password, and LAN). Note: May cause connection issues with older smart home (IoT) devices."
+msgstr "一鍵開啟路由器間的無縫切換（基本前提：帳號、密碼一樣 + 同一區域網路）。注意：可能導致老舊的智慧家庭（IoT）設備無法連線。"
+
+msgid "⚠️ Manual Configuration Warning"
+msgstr "⚠️ 手動設定警告"
+
+msgid "Underlying parameter mismatch detected, which may cause roaming failures. Please toggle this switch off and on again, then save to apply the standard seamless roaming profile."
+msgstr "檢測到底層參數與預設不一致，可能會導致漫遊失敗。建議將開關關閉後重新開啟，儲存後即可加入多設備全空間「絲滑」跳轉的「朋友圈」。"
+
+msgid "Roaming"
+msgstr "漫遊"
+
+msgid "Roaming Enabled"
+msgstr "已開通漫遊"
+
+msgid "Click to Fix"
+msgstr "點擊修復"
+
+msgid "Click to Settings"
+msgstr "點擊直達設定"
+
+msgid "WAN Blind-Switch: Unplug the WAN cable for 10 seconds and reconnect to auto-detect and switch the connection type (takes about 2 mins)."
+msgstr "<b style=\"color: #ef4444;\">盲切WAN 口上網方式：斷開 WAN 網線 10 秒再插回，系統會自動偵測並切換上網方式（過程約 2 分鐘）</b>"
+
+msgid "New Config"
+msgstr "新建"
+
+msgid "Modified"
+msgstr "新修改"
+
+msgid "Security Warning"
+msgstr "⚠️ 無密碼安全警告"
+
+msgid "You are setting up an Open Wi-Fi network without a password. Anyone nearby will be able to connect and access your network.<br><br>Are you sure you want to continue?"
+msgstr "您正在設定無密碼的開放 Wi-Fi，附近任何人都可以隨意連線並存取您的區域網路設備。<br><br>您確定要繼續嗎？"
+
+msgid "Set your wireless network name and password."
+msgstr "設定您的無線網路名稱與密碼。"
+
+msgid "Skip this time"
+msgstr "略過本次引導"
+
+msgid "Don't show this again"
+msgstr "不再提示"
+
+msgid "✨ Reopen Wizard"
+msgstr "✨ 初始精靈"
+
+msgid "Skip Wi-Fi Setup (Keep current)"
+msgstr "暫不設定 Wi-Fi (保持現狀)"
+
+msgid "Not configured (Keep current)"
+msgstr "暫不設定 (保持當前狀態)"
+
+msgid "Not set"
+msgstr "未設定"
+
+msgid "No Password (Open)"
+msgstr "無密碼 (Open)"
+
+msgid "Wizard execution failed"
+msgstr "向導執行失敗"
+
+msgid "Configuration data processing failed"
+msgstr "配置數據處理失敗"
+
+msgid "Input validation failed"
+msgstr "輸入校驗失敗"
+
+msgid "Device Network Manager"
+msgstr "裝置網路管家"
+
+msgid "Terminal Device Monitoring & Static IP Management"
+msgstr "終端裝置狀態監控與固定 IP 管理"
+
+msgid "Rescan Network"
+msgstr "重新掃描網路"
+
+msgid "Refresh"
+msgstr "重新整理"
+
+msgid "Syncing underlying network data..."
+msgstr "正在同步底層網絡數據..."
+
+msgid "All"
+msgstr "全部"
+
+msgid "Mobile/Tablet"
+msgstr "手機平板"
+
+msgid "PC/Work"
+msgstr "電腦辦公"
+
+msgid "Smart Home"
+msgstr "智慧家電"
+
+msgid "Others"
+msgstr "其它"
+
+msgid "Select all available devices"
+msgstr "全選可用裝置"
+
+msgid "Selected"
+msgstr "已選擇"
+
+msgid "items"
+msgstr "項"
+
+msgid "Batch Unbind"
+msgstr "批次解除綁定"
+
+msgid "Batch Assign"
+msgstr "批次分配"
+
+msgid "Device Alias"
+msgstr "裝置備註名"
+
+msgid "e.g., John's PC"
+msgstr "例如: 小明的電腦"
+
+msgid "Quick Assign Strategy (Click to auto-fill)"
+msgstr "快速分配策略 (點擊自動計算填入)"
+
+msgid "Keep Original IP"
+msgstr "保持原 IP"
+
+msgid "Smart Categorization"
+msgstr "智慧分類"
+
+msgid "Sequential Memory"
+msgstr "記憶順延"
+
+msgid "Assign Static IP (Auto anti-conflict)"
+msgstr "分配固定 IP (自動防衝突)"
+
+msgid "e.g., 192.168.1.50"
+msgstr "例如: 192.168.1.50"
+
+msgid "Select Assign Strategy"
+msgstr "選擇分配策略"
+
+msgid "Keep Current IP (Recommended)"
+msgstr "保持目前 IP (安全推薦)"
+
+msgid "Convert the device's current random IP to a permanent static IP"
+msgstr "直接將裝置目前的隨機 IP 轉為永久固定"
+
+msgid "Smart Subnet (By Device Type)"
+msgstr "智慧分段 (按裝置類型)"
+
+msgid "Auto-identify mobile/PC, assign to exclusive subnets"
+msgstr "自動識別手機/電腦等，分別放入專屬網段"
+
+msgid "Specify Starting IP (Sequential)"
+msgstr "指定起始 IP (順延分配)"
+
+msgid "Enter starting suffix, sequentially assign to all selected devices"
+msgstr "填寫起始後綴，所有選中裝置依序順延分配"
+
+msgid "Starting IP"
+msgstr "分配起始 IP"
+
+msgid "Others:"
+msgstr "其它裝置:"
+
+msgid "Mobile/Tablet:"
+msgstr "手機平板:"
+
+msgid "PC/Work:"
+msgstr "電腦辦公:"
+
+msgid "Smart Home:"
+msgstr "智慧家電:"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "OK"
+msgstr "確定"
+
+msgid "No device records in this category"
+msgstr "該分類下沒有裝置紀錄"
+
+msgid "Online"
+msgstr "連線"
+
+msgid "Offline"
+msgstr "離線"
+
+msgid "Unoperable"
+msgstr "不可操作"
+
+msgid "Long-term Offline"
+msgstr "長期離線"
+
+msgid "Static"
+msgstr "靜態"
+
+msgid "Upstream Gateway"
+msgstr "上層閘道"
+
+msgid "Local System"
+msgstr "本機系統"
+
+msgid "System Core Route"
+msgstr "系統核心路由"
+
+msgid "System Reserved Device"
+msgstr "系統保留裝置"
+
+msgid "Edit"
+msgstr "修改"
+
+msgid "Unbind"
+msgstr "解除綁定"
+
+msgid "Quick Bind"
+msgstr "一鍵固定"
+
+msgid "Unknown Device"
+msgstr "未知裝置"
+
+msgid "Unknown IP"
+msgstr "未知IP(無外網)"
+
+msgid "Terminal Addressed IP"
+msgstr "終端自簽IP"
+
+msgid "Edit Device Info"
+msgstr "修改裝置資訊"
+
+msgid "Quick Bind IP"
+msgstr "一鍵固定 IP"
+
+msgid "Configuring MAC:"
+msgstr "正在為 MAC: "
+
+msgid "Save Changes"
+msgstr "儲存修改"
+
+msgid "Bind Device"
+msgstr "綁定此裝置"
+
+msgid "Safely writing and restarting services..."
+msgstr "正在安全寫入並無感重啟服務..."
+
+msgid "Unbind IP"
+msgstr "解除 IP 綁定"
+
+msgid "Are you sure you want to unbind the static IP for device (<b>{mac}</b>)?"
+msgstr "確定要解除對該裝置 (<b>{mac}</b>) 的靜態 IP 綁定嗎？"
+
+msgid "Confirm Unbind"
+msgstr "確認解綁"
+
+msgid "Releasing static binding..."
+msgstr "正在釋放靜態綁定..."
+
+msgid "Batch Unbind Devices"
+msgstr "批次解綁裝置"
+
+msgid "Among the {total} selected devices, <b>{valid}</b> have fixed IPs.<br><br>Are you sure you want to unbind them?"
+msgstr "選中的 {total} 台裝置中，有 <b>{valid}</b> 台目前已固定 IP。<br><br>確定要解除它們的綁定嗎？"
+
+msgid "Batch releasing IPs, please wait..."
+msgstr "正在批次釋放 IP，請稍候..."
+
+msgid "Batch Assign Settings"
+msgstr "批次分配設定"
+
+msgid "Select Assign Strategy <span style=\"font-weight:normal; font-size:13.5px; color:#64748b;\">(Selected <b style=\"color:#3b82f6;\">{count}</b> devices)</span>"
+msgstr "選擇分配策略 <span style=\"font-weight:normal; font-size:13.5px; color:#64748b;\">(已選取 <b style=\"color:#3b82f6;\">{count}</b> 台裝置)</span>"
+
+msgid "Start Assign"
+msgstr "開始分配"
+
+msgid "Avoiding conflicts and silently writing rules..."
+msgstr "正在雷達避衝突並靜默寫入規則..."
+
+msgid "No device records found in current LAN"
+msgstr "目前區域網路內未發現任何裝置紀錄"
+
+msgid "❌ Scan failed: Cannot retrieve underlying data"
+msgstr "❌ 掃描失敗：無法獲取底層資料"
+
+msgid "❌ The IP pool for this type is full. Please expand the range or choose another strategy!"
+msgstr "❌ 該類型的 IP 分段池已全部被佔滿，請擴大範圍或選擇其它策略！"
+
+msgid "IP address cannot be empty!"
+msgstr "IP 位址不能為空！"
+
+msgid "❌ IP Conflict Blocked!"
+msgstr "❌ IP 衝突攔截！"
+
+msgid "The IP [{ip}] is occupied by device [{name}]."
+msgstr "您輸入的 IP [{ip}] 已被區域網路中的設備【{name}】佔用。"
+
+msgid "Please modify the strategy or enter a free IP!"
+msgstr "請修改策略或輸入一個未被佔用的空閒 IP！"
+
+msgid "💡 Tip: The device is already fixed at this IP. No changes needed!"
+msgstr "💡 提示：該裝置已經是目前 IP 且已固定，設定未發生任何改變，無需重複提交！"
+
+msgid "💡 Tip: The {count} selected devices are all [Unbound]. No unbind action needed!"
+msgstr "💡 提示：您選取的 {count} 台裝置目前全是【未綁定】狀態，無需執行解綁操作！"
+
+msgid "Starting suffix must be between 2 and 254!"
+msgstr "起始後綴必須在 2 到 254 之間！"
+
+msgid "❌ IP pool insufficient!"
+msgstr "❌ IP 資源池不足！"
+
+msgid "Only {avail} IPs left from .{suf}, but {count} devices selected."
+msgstr "從 .{suf} 開始僅剩 {avail} 個可用 IP，但您選了 {count} 台設備。"
+
+msgid "❌ [{name}] assignment failed!"
+msgstr "❌ [{name}] 分配失敗！"
+
+msgid "Selected {req} devices, but only {avail} IPs available in the preset range."
+msgstr "選中了 {req} 台設備，但預設網段內僅剩 {avail} 個可用 IP。"
+
+msgid "Please expand the IP range for this category!"
+msgstr "請擴大該分類的 IP 範圍！"
+
+msgid "💡 Smart block: According to your strategy, the {count} selected devices are already fixed with unchanged IPs. No need to rewrite rules!"
+msgstr "💡 智慧攔截：根據您的策略計算，選取的 {count} 台裝置【均已固定且 IP 未改變】，無需重複下發規則！"
+
+msgid "Infinite"
+msgstr "永久"
+
+msgid "Expired"
+msgstr "已過期"
+
+msgid "Terminal Device & IP Binding"
+msgstr "終端裝置與 IP 綁定"
+
+msgid "Pending"
+msgstr "待生效"
+
+msgid "Device Type (By IP)"
+msgstr "類型（按IP）"
+
+msgid "Device Type (Built-in)"
+msgstr "類型（內置）"
+
+msgid "Custom Groups"
+msgstr "自定義組"
+
+msgid "Filter by IP Subnet"
+msgstr "按 IP 網段歸類"
+
+msgid "Checked: Classify device types by IP subnet"
+msgstr "勾選：依據 IP 網段來對設備分類"
+
+msgid "Unchecked: Classify device types by built-in names"
+msgstr "取消：依據內建名稱來對設備分類"
+
+msgid "Group Name"
+msgstr "分組名稱"
+
+msgid "Group "
+msgstr "分組 "
+
+msgid "Reason: RPC interface unresponsive ({err})"
+msgstr "原因：RPC 介面無回應 ({err})"
+
+msgid "Please run this command in router SSH to restart the service: /etc/init.d/rpcd restart"
+msgstr "請在路由器 SSH 執行此指令重啟服務：/etc/init.d/rpcd restart"
+
+msgid "❌ Subnet Conflict: IP ranges between groups cannot overlap!"
+msgstr "❌ 網段衝突：不同分組間的 IP 範圍不能有重疊！"
+
+msgid "Conflicting groups: {groups}"
+msgstr "衝突組：{groups}"
+
+msgid "❌ Save Failed: Group names cannot be duplicated!"
+msgstr "❌ 儲存失敗：分組名稱不能重複！"
+
+msgid "Duplicate name: {name}"
+msgstr "重複名稱：{name}"
+
+msgid "❌ Save Failed: IPs must be between 2-254 and format must be valid!"
+msgstr "❌ 保存失敗：IP 必須在 2-254 之間，且存在格式錯誤！"
+
+msgid "❌ IP pool reached the end (254). Cannot auto-append. Please arrange subnets manually!"
+msgstr "❌ IP 段已分配到末尾 (達到254)，無法繼續自動追加，請手動整理網段！"
+
+msgid "Visiting"
+msgstr "正在訪問"
+
+msgid "Department Network Segments"
+msgstr "自定義組IP選號池"
+
+msgid "+ Add New Department"
+msgstr "+ 新建分組"
+
+msgid "Group Pool (Auto Assign)"
+msgstr "自定義分組網段 (自動發號)"
+
+msgid "Assign free IPs automatically from the selected Target Group's specific IP range"
+msgstr "自動從下方選擇的“目標分組”所設定的專屬 IP 段中提取空閒 IP 進行分配"
+
+msgid "Target Department"
+msgstr "目標分組"
+
+msgid "Group IP Pool"
+msgstr "自定義分組專屬網段"
+
+msgid "❌ The IP pool for the selected department is full! Please expand the range."
+msgstr "❌ 該分組的 IP 池已全部分配完畢！請前往“管理分組”擴大網段範圍。"
+
+msgid "Uncategorized"
+msgstr "未分組"
+
+msgid "Assign to Group (Optional)"
+msgstr "歸入自定義組 (可選)"
+
+msgid "-- Uncategorized (None) --"
+msgstr "-- 不加入任何組 (未分組) --"
+
+msgid "❌ Strategy Error: Please select a Target Group first to allocate IPs from its pool!"
+msgstr "❌ 策略錯誤：請先選擇一個“目標組”，以便從其專屬網段中分配 IP！"
+
+msgid "Manage device network access anytime, anywhere"
+msgstr "隨時隨地，極簡管控該設備的網絡權限"
+
+msgid "⛔ Block Internet (WAN)"
+msgstr "⛔ 一鍵斷網 (禁止外網)"
+
+msgid "Instantly cut off internet access. LAN communication remains normal."
+msgstr "立即斷開該設備訪問互聯網的權限。局域網內互通正常。"
+
+msgid "🛡️ LAN Isolation (Anti-snooping)"
+msgstr "🛡️ 局域網隔離 (接下級交換機的設備失效)"
+
+msgid "Block internal network access for this device to prevent scanning and privacy leaks."
+msgstr "隔離該設備通過本路由器內網訪問權限，阻止內網掃描，防護隱私洩露。"
+
+msgid "🚀 DMZ Host (Expose to WAN)"
+msgstr "🚀 DMZ 主機 (暴露到公網)"
+
+msgid "Forward all WAN ports to this device. Only one device allowed."
+msgstr "將外網端口全轉發給該設備。僅能開啟一台設備。"
+
+msgid "Click to control access"
+msgstr "點擊管控權限"
+
+msgid "❌ Cannot enable DMZ: Device has no valid IP or is offline!"
+msgstr "❌ 無法開啟 DMZ：該設備尚未獲取到有效 IP，或不在線！"
+
+msgid "❌ Denied! Only one DMZ host allowed."
+msgstr "❌ 拒絕！僅允許設定一台 DMZ 主機。"
+
+msgid "Device [ "
+msgstr "設備 [ "
+
+msgid " ] is currently the DMZ."
+msgstr " ] 目前已是 DMZ。"
+
+msgid "Please disable its DMZ first!"
+msgstr "請先關閉該設備的 DMZ 功能！"
+
+msgid "❌ Save failed!"
+msgstr "❌ 儲存失敗！"
+
+msgid "Reason: RPC Error ({err})."
+msgstr "原因：RPC 錯誤 ({err})。"
+
+msgid "Please run `/etc/init.d/rpcd restart` in SSH and try again!"
+msgstr "請在 SSH 執行 `/etc/init.d/rpcd restart` 後再試一次！"
+
+msgid "Reason: {err}"
+msgstr "原因：{err}"
+
+msgid "Please run `/etc/init.d/rpcd restart` in SSH"
+msgstr "請在 SSH 執行 `/etc/init.d/rpcd restart`"
+
+msgid "Firewall & Access Control"
+msgstr "防火牆與權限管控"
+
+msgid "Live Connections"
+msgstr "實時連接數"
+
+msgid "Monitor real-time connections (Auto turn off in 3 mins)"
+msgstr "監控設備實時並發連接數 (開啟3分鐘後自動關閉以節省性能)"
+
+msgid "Net Blocked"
+msgstr "已斷網"
+
+msgid "Isolated"
+msgstr "已隔離"
+
+msgid "DMZ Host"
+msgstr "DMZ 主機"
+
+msgid "Conns"
+msgstr "連接"
+
+msgid "❌ Invalid IP format! Please enter a valid IPv4 address (e.g., 192.168.1.50)"
+msgstr "❌ IP格式錯誤！請輸入合法的IPv4位址 (例如: 192.168.1.50)"
+
+msgid "Public IPv6 (Click to copy):"
+msgstr "公網 IPv6 (點擊即可複製):"
+
+msgid "First IPv6 address copied successfully:"
+msgstr "首個 IPv6 地址已成功複製："
+
+msgid "Export Groups"
+msgstr "匯出自定義"
+
+msgid "Import Groups"
+msgstr "匯入自定義"
+
+msgid "✅ Import successful!"
+msgstr "✅ 匯入成功！"
+
+msgid "Please verify and click [Save] below to apply."
+msgstr "請檢查無誤後，點擊下方【儲存】按鈕生效。"
+
+msgid "❌ Import failed!"
+msgstr "❌ 匯入失敗！"
+
+msgid "Invalid or corrupted file format. Please select a valid JSON backup file."
+msgstr "檔案格式錯誤或已損壞，請選擇正確的 JSON 備份檔。"
+
+msgid "Suspected Spoofed Device"
+msgstr "疑似偽裝或新設備"
+
+msgid "Factory Reset"
+msgstr "恢復出廠"
+
+msgid "⚠️ Danger: Restore Default Network"
+msgstr "⚠️ 危險操作：恢復初始網路"
+
+msgid "Are you sure you want to clear all static IPs and firewall rules set by Netwiz?<br><br><span style=\"color:#ef4444; font-weight:bold;\">This operation will delete all groups, blacklists, isolations, and DMZ settings, and restart network services.</span>"
+msgstr "確定要清空所有由 Netwiz 網絡管家設定的靜態 IP 和防火牆規則嗎？<br><br><span style=\"color:#ef4444; font-weight:bold;\">此操作將刪除所有分組、黑名單、隔離和 DMZ 設定，並重啟網路服務。</span>"
+
+msgid "Cleaning up and restarting network services..."
+msgstr "正在大掃除並重啟網路服務..."
+
+msgid "⚡ Connection Radar Analysis"
+msgstr "⚡ 連線雷達分析"
+
+msgid "Diving into system kernel to capture connection records..."
+msgstr "正在潛入系統內核抓取連線記錄..."
+
+msgid "Web/HTTPS"
+msgstr "網頁/常規"
+
+msgid "DNS/NTP"
+msgstr "DNS解析"
+
+msgid "UDP Stream/Game"
+msgstr "UDP串流/遊戲"
+
+msgid "P2P/High Ports"
+msgstr "P2P下載/掛機"
+
+msgid "Others/Unknown"
+msgstr "其他/未知"
+
+msgid "# Successfully parsed {total} source connection records..."
+msgstr "# 成功解析到 {total} 條源連線記錄..."
+
+msgid "root@OpenWrt:~# cat /proc/net/nf_conntrack | awk '...' # (Filtering src={ip})"
+msgstr "root@OpenWrt:~# cat /proc/net/nf_conntrack | awk '...' # (過濾源IP={ip})"
+
+msgid "[ No active connection records ]"
+msgstr "[ 暫無活動連線記錄 ]"
+
+msgid "... (First 50 records shown for performance) ..."
+msgstr "... (已截斷顯示前 50 條數據以保障效能) ..."
+
+msgid "Analysis failed: {err}"
+msgstr "抓取失敗: {err}"
+
+msgid "Export Config"
+msgstr "匯出配置"
+
+msgid "Import Config"
+msgstr "匯入配置"
+
+msgid "📦 Packing Network Config"
+msgstr "📦 正在打包網路配置"
+
+msgid "<div style=\"text-align:center; padding:20px; color:#64748b;\"><div class=\"nd-spinner\" style=\"margin:0 auto 15px auto;\"></div>Generating exclusive backup file<br><br><span style=\"font-size:12px;\">(Includes: WAN, Wi-Fi, IPv6, Bypass, Static IPs & Firewall rules)</span></div>"
+msgstr "<div style=\"text-align:center; padding:20px; color:#64748b;\"><div class=\"nd-spinner\" style=\"margin:0 auto 15px auto;\"></div>正在生成專屬備份檔案<br><br><span style=\"font-size:12px;\">(包含：寬頻、Wi-Fi、IPv6、旁路由、靜態IP及防火牆規則)</span></div>"
+
+msgid "Please wait..."
+msgstr "請稍候..."
+
+msgid "✅ Export Successful"
+msgstr "✅ 匯出成功"
+
+msgid "Core network configuration file has been successfully downloaded!"
+msgstr "核心網路配置檔案已成功下載！"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "❌ Export Failed"
+msgstr "❌ 匯出失敗"
+
+msgid "Backend returned no valid data"
+msgstr "後端未回傳有效數據"
+
+msgid "Error occurred: "
+msgstr "發生錯誤: "
+
+msgid "⚠️ Confirm Overwrite?"
+msgstr "⚠️ 確認覆蓋網路配置？"
+
+msgid "<span style=\"color:#ef4444; font-weight:bold;\">About to overwrite the router's core network settings!</span><br><br><span style=\"font-size:12.5px; color:#ef4444;\">💡 <b>Safety Mechanism:</b> The system will automatically backup the current state to the <code style=\"background:#10b981; padding:2px 4px; border-radius:4px;\">/root/netwiz_bak/</code> directory before importing.</span><br><br>Network services will <b>automatically restart</b> after import, which may cause brief Wi-Fi/LAN disconnection. Please confirm."
+msgstr "<span style=\"color:#ef4444; font-weight:bold;\">即將覆蓋當前路由器的核心網路設定！</span><br><br><span style=\"font-size:12.5px; color:#ef4444;\">💡 <b>安全機制：</b>系統會在匯入前，自動將當前狀態備份到路由器的 <code style=\"background:#10b981; padding:2px 4px; border-radius:4px;\">/root/netwiz_bak/</code> 專屬目錄下以防萬一。</span><br><br>匯入完成後將會<b>自動重啟網路服務</b>，Wi-Fi 和區域網路可能會短暫斷線，請確認。"
+
+msgid "Confirm & Apply"
+msgstr "確認匯入並套用"
+
+msgid "Writing configuration and restarting network services,<br><b>Please wait...</b> Network may disconnect briefly, taking about 10-25 seconds..."
+msgstr "正在寫入配置並重啟網路服務，<br><b>請稍候...</b> 網路可能會短暫斷開，大約需要 10-25 秒..."
+
+msgid "⬆️ Restore Network Config"
+msgstr "⬆️ 恢復網路配置"
+
+msgid "<div style=\"text-align:center; padding:20px; color:#64748b;\"><div class=\"nd-spinner\" style=\"margin:0 auto 15px auto;\"></div>Reading router backup records...</div>"
+msgstr "<div style=\"text-align:center; padding:20px; color:#64748b;\"><div class=\"nd-spinner\" style=\"margin:0 auto 15px auto;\"></div>正在讀取路由器備份記錄...</div>"
+
+msgid "[ No history backups found ]"
+msgstr "[ 暫無歷史備份記錄 ]"
+
+msgid "📂 Restore from Router History"
+msgstr "📂 從路由器歷史備份恢復"
+
+msgid "⬇️ Restore Selected Backup"
+msgstr "⬇️ 恢復選中的備份"
+
+msgid "— OR —"
+msgstr "— 或者 —"
+
+msgid "💻 Upload from Local PC"
+msgstr "💻 從本機電腦上傳恢復"
+
+msgid "📁 Browse PC Files..."
+msgstr "📁 瀏覽電腦檔案..."
+
+msgid "❌ Read Failed"
+msgstr "❌ 讀取失敗"
+
+msgid "Unable to fetch router backup list."
+msgstr "無法獲取路由器備份列表。"
+
+msgid "Auto Backup"
+msgstr "自動靜默備份"
+
+msgid "Before Import"
+msgstr "匯入配置前備份"
+
+msgid "Before Reset"
+msgstr "重置網路前備份"
+
+msgid "-- Keep Unchanged --"
+msgstr "-- 保持不變 --"
+
+msgid "Reserved"
+msgstr "預留"
+
+msgid "Note:"
+msgstr "說明："
+
+msgid "Custom group names are not strictly bound to IP subnets. The ranges are only used for automatic IP assignment when a group is selected."
+msgstr "自訂群組的名稱不會強制綁定 IP 網段，網段也不受名稱限制，僅用於選擇自訂群組時自動發號到對應網段。"
+
+msgid "When enabled, [Terminal Device & IP Binding] can assign short IPv6 addresses to PCs."
+msgstr "聯動【終端設備與 IP 綁定】固定 IP，電腦享受短 IPv6"
+
+msgid "Primary DNS:"
+msgstr "主 DNS:"
+
+msgid "Secondary DNS:"
+msgstr "備 DNS:"
+
+msgid "⚠️ Non-standard parameters (Default configuration recommended)"
+msgstr "⚠️ 與預設參數不一致 (建議使用預設設定)"
+
+msgid "Cable Unplugged or Wrong Port"
+msgstr "網線未連接 或 插錯網口"
+
+msgid "System detected NO SIGNAL on the <b>WAN port</b>!<br><br><b style=\"color:#ef4444;\">Troubleshooting:</b><br>1. Did you plug the upstream cable into the <b>LAN port</b>?<br>2. Are both ends plugged in tightly? Is the modem powered on?<br>"
+msgstr "系統檢測到路由器的 <b>WAN 口（外網口）</b> 沒有信號！<br><br><b style=\"color:#ef4444;\">💡 新手常見錯誤排查：</b><br>1. 您是不是把上級網線 <b>插錯到了 LAN 口</b>？<br>2. 網線兩端是否已插緊？光貓/牆壁網口是否已通電？<br>"
+
+msgid "Detecting in background... This will close automatically once connected."
+msgstr "🔄 正在後台極速偵測... 插好後本窗口將自動消失"
+
+msgid "I am an AP / Ignore for now"
+msgstr "我是旁路由（中繼）/ 暫不處理"
+
+msgid "Severe Warning: Routing Loop"
+msgstr "🚨 嚴重警告：網絡衝突死環"
+
+msgid "System detected that the upstream network (<b style=\"color:#ef4444;\">{wan_ip}</b>) and the LAN (<b style=\"color:#ef4444;\">{lan_ip}</b>) are in the same subnet!<br><br>This will crash the router. <b style=\"color:#059669;\">Please confirm or modify the new LAN IP below and click auto-evade:</b><br><br>"
+msgstr "系統實時檢測到，入戶網絡 (<b style=\"color:#ef4444;\">{wan_ip}</b>) 與本路由器的局域網 (<b style=\"color:#ef4444;\">{lan_ip}</b>) 處於同一網段！<br><br>這將導致路由器徹底癱瘓。<b style=\"color:#059669;\">請確認或修改下方的新局域網 IP，並點擊一鍵避讓：</b><br><br>"
+
+msgid "Modify and Restart Network"
+msgstr "立即修改並重啟網絡"
+
+msgid "Invalid IP format! System restored safe default, please confirm."
+msgstr "❌ 無效的 IP 格式！系統已恢復安全推薦值，請重新確認。"
+
+msgid "Still conflicting! The modified IP is still in the same subnet as upstream.\nSystem restored safe default, please change the 3rd number!"
+msgstr "❌ 依然衝突！修改後的 IP 仍與上級網絡在同一網段。\n系統已恢復安全推薦值，請修改第三段數字！"
+
+msgid "IMPORTANT:\n\nTo resolve the fatal network loop, the system must change LAN IP and restart immediately.\n\nChanges you made on this page will NOT be saved.\nPlease reconfigure after the network restarts and redirects to the new IP.\n\nContinue to fix conflict?"
+msgstr "⚠️ 重要提示：\n\n為優先解決致命的網絡死環，系統必須立即修改局域網 IP 並重啟。\n\n您剛才填寫的【當前頁面的其他配置】將不會被保存。\n請在網絡重啟、跳轉到新 IP 後重新配置。\n\n確定要立即修復衝突嗎？"
+
+msgid "Network Conflict Blocked"
+msgstr "⚠️ 網絡衝突已攔截"
+
+msgid "Upstream network ({wan_ip}) conflicts with local LAN ({lan_ip})!<br><br>Please click below to safely evade to: <b>{safe_ip}</b> to finish setup."
+msgstr "檢測到上級網絡分配的地址 ({wan_ip}) 與本路由器的內網 ({lan_ip}) 發生嚴重衝突！<br><br>請先點擊下方按鈕安全避讓至：<b>{safe_ip}</b>，隨後即可正常完成嚮導。"
+
+msgid "Auto Evade"
+msgstr "一鍵自動避讓"
+
+msgid "Cross-Subnet Loop Blocked"
+msgstr "⚠️ 跨網段路由死環攔截"
+
+msgid "The LAN IP ({ip}) you set is in the same subnet as your upstream network ({wan_ip}), which will crash the router!<br><br>Suggested evasion to: <b>{safe_ip}</b>"
+msgstr "您設置的 LAN IP ({ip}) 與您的入戶網絡 ({wan_ip}) 處於同一網段，這會導致路由器癱瘓！<br><br>建議一鍵避讓至：<b>{safe_ip}</b>"
+
+msgid "Fix and Apply"
+msgstr "一鍵修復並應用"
+
+msgid "Edit Manually"
+msgstr "我自己去改"
+
+msgid "Upstream network ({wan_ip}) conflicts with local LAN ({lan_ip})!<br><br>You MUST change device LAN IP. Suggested evasion to: <b>{safe_ip}</b>"
+msgstr "檢測到上級網絡分配的地址 ({wan_ip}) 與本路由器的內網 ({lan_ip}) 發生嚴重衝突！<br><br>必須修改本設備的 LAN IP。系統建議安全避讓至：<b>{safe_ip}</b>"
+
+msgid "Severe Physical Conflict"
+msgstr "⚠️ 嚴重物理衝突"
+
+msgid "The WAN Static IP ({ip}) you set is exactly the same as the upstream Gateway!<br><br>This causes a severe physical loop. Please change your Static IP (e.g., {suggest_ip})."
+msgstr "您設置的 WAN 靜態 IP ({ip}) 與上級網絡的真實網關完全相同！<br><br>這將導致嚴重的物理死環。請修改您的靜態 IP（例如改為 {suggest_ip}）。"
+
+msgid "The AP IP ({ip}) you set is exactly the same as the upstream Gateway!<br><br>This will paralyze the network. Please change to another free IP (e.g., {suggest_ip})."
+msgstr "您設置的旁路由 IP ({ip}) 與上級網絡的真實網關完全相同！<br><br>這將導致全屋網絡癱瘓。請修改為同網段的其他空閒 IP（例如 {suggest_ip}）。"
+
+msgid "Wake on LAN (WOL)"
+msgstr "局域網喚醒 (WOL)"
+
+msgid "Wake packet sent to {mac}!"
+msgstr "已向 {mac} 發送喚醒封包！"
+
+msgid "(Device booting may take a minute)"
+msgstr "(設備開機可能需要一分鐘時間)"
+
+msgid "Quick Setup Wizard"
+msgstr "快速設置嚮導"
+
+msgid "Step 1: Admin Password"
+msgstr "第一步：管理員密碼"
+
+msgid "Step 2: Internet Setup"
+msgstr "第二步：上網設置"
+
+msgid "Step 3: Wi-Fi Setup"
+msgstr "第三步：Wi-Fi 設置"
+
+msgid "Step 4: Confirm & Apply"
+msgstr "第四步：確認並套用"
+
+msgid "Confirm Password"
+msgstr "確認密碼"
+
+msgid "Enter password again"
+msgstr "請再次輸入密碼"
+
+msgid "Passwords do not match, please try again!"
+msgstr "兩次輸入的密碼不一致，請重新檢查！"
+
+msgid "Skip Password Setup (Keep current)"
+msgstr "暫不配置 管理員密碼 (保持現狀)"
+
+msgid "Router Admin Password (Optional)"
+msgstr "路由器管理密碼 (可選)"
+
+msgid "Keep empty to retain current password"
+msgstr "留空則保持目前密碼不變"
+
+msgid "Skip Wizard"
+msgstr "跳過嚮導"
+
+msgid "Releasing wizard lock, entering official dashboard..."
+msgstr "正在退出嚮導，進入後台..."
+
+msgid "This password will be used for logging into the router web interface and SSH. Setting it now is highly recommended."
+msgstr "💡 此密碼將用於日後登入路由器後台及 SSH，建議立即設定。"
+
+msgid "Please enter a new password or check \"Skip Password Setup\"!"
+msgstr "請輸入新管理員密碼，或勾選「暫不配置」！"
+
+msgid "Smart Connect"
+msgstr "多頻合一"
+
+msgid "Independent Bands"
+msgstr "分頻獨立"
+
+msgid "WISP Repeater"
+msgstr "中繼 (WISP)"
+
+msgid "Disabled"
+msgstr "未開啟"
+
+msgid "Network Name (5G_Game)"
+msgstr "無線網路名稱 (5G_Game)"
+
+msgid "Wi-Fi Password (5G_Game)"
+msgstr "Wi-Fi 密碼 (5G_Game)"
+
+msgid "The underlying network status is not fully loaded. Please wait before submitting to prevent configuration loss."
+msgstr "底層網路狀態尚未加載完畢，請等待頁面初始化完成後再提交，以防覆蓋丟失配置。"
+
+msgid "Configuration complete! Automatically logging you in..."
+msgstr "配置完成！正在為您自動登入系統..."
+
+msgid "Password setup failed: "
+msgstr "密碼設定失敗: "
+
+msgid "No Wi-Fi hardware detected, this step will be skipped automatically.<br>Please click [Next Step] directly."
+msgstr "未檢測到 Wi-Fi 硬體，本步驟自動跳過。<br>請直接點擊右下角【下一步】。"
